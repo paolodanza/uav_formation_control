@@ -28,3 +28,17 @@ Questo repository contiene un framework sviluppato in MATLAB per la simulazione,
     MATLAB (consigliata versione R2020b o successiva)
 
     Control System Toolbox
+
+🏁 Come iniziare
+
+    Clona la repository:
+    Bash
+
+    git clone https://github.com/tuo-username/nome-repo.git
+
+    Apri MATLAB e spostati nella cartella del progetto.
+
+    Esegui il file main:
+    Matlab
+
+    run('NUOVO_fleet_control.m')
